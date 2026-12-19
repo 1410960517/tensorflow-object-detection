@@ -1,0 +1,7 @@
+# TensorFlow 1.x 项目；Python 3.6/3.7 推荐
+tensorflow==1.15.0
+numpy
+Pillow
+matplotlib
+opencv-python
+six
